@@ -27,8 +27,8 @@ services:
 
     backend:
         build:
-            context: ./backend
-            dockerfile: Dockerfile
+            context: ..
+            dockerfile: crm-system/backend/Dockerfile
         container_name: crm_backend
         restart: unless-stopped
         env_file:
@@ -41,11 +41,12 @@ services:
             postgres:
                 condition: service_healthy
         volumes:
-            - ./backend/src:/app/src
-            - ./backend/prisma:/app/prisma
-            - ./backend/prisma.config.ts:/app/prisma.config.ts
-            - ./backend/.env:/app/.env
-            - /app/dist
+            - ./backend/src:/workspace/crm-system/backend/src
+            - ./backend/prisma:/workspace/crm-system/backend/prisma
+            - ./backend/prisma.config.ts:/workspace/crm-system/backend/prisma.config.ts
+            - ./backend/.env:/workspace/crm-system/backend/.env
+            - /workspace/crm-system/backend/dist
+            - /workspace/node_modules
         networks:
             - crm_network
         healthcheck:
@@ -63,8 +64,8 @@ services:
 
     frontend:
         build:
-            context: ./frontend
-            dockerfile: Dockerfile.dev
+            context: ..
+            dockerfile: crm-system/frontend/Dockerfile.dev
         container_name: crm_frontend
         restart: unless-stopped
         env_file:
@@ -74,9 +75,9 @@ services:
         depends_on:
             - backend
         volumes:
-            - ./frontend:/app
-            - /app/node_modules
-            - /app/build
+            - ./frontend:/workspace/crm-system/frontend
+            - /workspace/node_modules
+            - /workspace/crm-system/frontend/build
         networks:
             - crm_network
         healthcheck:

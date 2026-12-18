@@ -20,18 +20,22 @@
     "type": "module",
     "main": "index.js",
     "scripts": {
-        "build": "npm run build --workspaces",
-        "test": "npm run -w backend test",
-        "lint": "npm run lint --workspaces",
         "dev": "npm run dev --workspaces",
+        "build": "npm run build --workspaces",
+        "lint": "npm run lint --workspaces --if-present",
+        "test": "npm run -w backend test",
         "docker:up": "docker compose -f crm-system/docker-compose.yml up -d",
         "docker:down": "docker compose -f crm-system/docker-compose.yml down",
+        "docker:build": "docker compose -f crm-system/docker-compose.yml up -d --build",
         "docker:logs": "docker compose -f crm-system/docker-compose.yml logs -f",
-        "prisma:generate": "docker exec -it crm_backend npx prisma generate",
-        "prisma:reset": "docker exec -it crm_backend npx prisma migrate reset",
-        "db:deploy": "npx -w backend db:deploy"
+        "prisma:generate": "docker compose -f crm-system/docker-compose.yml exec backend prisma generate",
+        "prisma:reset": "docker compose -f crm-system/docker-compose.yml exec backend prisma migrate reset",
+        "prisma:seed": "docker compose -f crm-system/docker-compose.yml exec backend npm run seed",
+        "db:deploy": "npm run -w backend db:deploy"
     },
-    "dependencies": {
-        "react-router-dom": "^7.18.3"
+    "allowScripts": {
+        "@prisma/engines@7.10.1": true,
+        "esbuild@0.28.2": true,
+        "prisma@7.10.1": true
     }
 }
