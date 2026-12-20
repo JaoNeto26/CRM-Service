@@ -4,17 +4,12 @@ function Home() {
     return (
         <div>
             <div className="home-body">
-                <div className="side-menu">
-                    <p>Menu Item 1</p>
-                    <p>Menu Item 2</p>
-                    <p>Menu Item 3</p>
-                    <p>Menu Item 4</p>
-                    <p>Menu Item 5</p>
+                {/*<div className="side-menu">
                     <Link to="/calendar">Go to Calendar</Link>
                 </div>
                 <div className="main-content">
                     <h1>Home</h1>
-                </div>
+                </div> */}
             </div>
         </div>
     );

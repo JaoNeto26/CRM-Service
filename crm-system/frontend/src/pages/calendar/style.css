@@ -18,7 +18,7 @@ body {
     max-width: 700px;
     background-color: #f6f4e8;
     border-radius: 25px;
-    box-shadow: 4px 4px 64px rgba(0, 0, 0, 0.25);
+    box-shadow: 4px 4px 24px rgba(0, 0, 0, 0.25);
     padding: 20px;
 }
 .calendar-header {

@@ -1,0 +1,39 @@
+.sidebar {
+    min-width: 300px;
+    border-right: 1px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-name {
+    font-size: 32px;
+    padding: 15px;
+    user-select: none;
+    cursor: default;
+}
+
+.nav-browser {
+    margin: auto 0;
+}
+
+.ti {
+    font-size: 35px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    text-decoration: none;
+    color: #333333;
+    background-color: transparent;
+    border-radius: 15px;
+    margin-bottom: 5px;
+}
+
+.nav-link.active {
+    color: #f6f4e8;
+    background-color: #525965;
+}
