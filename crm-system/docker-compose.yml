@@ -35,6 +35,7 @@ services:
             - ./backend/.env
         environment:
             NODE_OPTIONS: "--max-old-space-size=512"
+        command: ["npm", "run", "dev"]
         ports:
             - "${BACKEND_PORT}:3001"
         depends_on:
@@ -43,7 +44,9 @@ services:
         volumes:
             - ./backend/src:/workspace/crm-system/backend/src
             - ./backend/prisma:/workspace/crm-system/backend/prisma
+            - ./backend/generated:/workspace/crm-system/backend/generated
             - ./backend/prisma.config.ts:/workspace/crm-system/backend/prisma.config.ts
+            - ./backend/tsconfig.json:/workspace/crm-system/backend/tsconfig.json
             - ./backend/.env:/workspace/crm-system/backend/.env
             - /workspace/crm-system/backend/dist
             - /workspace/node_modules

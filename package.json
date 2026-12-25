@@ -28,8 +28,8 @@
         "docker:down": "docker compose -f crm-system/docker-compose.yml down",
         "docker:build": "docker compose -f crm-system/docker-compose.yml up --build",
         "docker:logs": "docker compose -f crm-system/docker-compose.yml logs -f",
-        "prisma:generate": "docker compose -f crm-system/docker-compose.yml exec backend prisma generate",
-        "prisma:reset": "docker compose -f crm-system/docker-compose.yml exec backend prisma migrate reset",
+        "prisma:generate": "docker compose -f crm-system/docker-compose.yml exec backend npx prisma generate",
+        "prisma:reset": "docker compose -f crm-system/docker-compose.yml exec backend npx prisma migrate reset",
         "prisma:seed": "docker compose -f crm-system/docker-compose.yml exec backend npm run seed",
         "db:deploy": "npm run -w backend db:deploy"
     },

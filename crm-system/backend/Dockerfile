@@ -20,4 +20,4 @@ COPY crm-system/backend ./crm-system/backend
 
 EXPOSE 3001
 
-CMD ["sh", "-c", "npx prisma db push --accept-data-loss && npm run dev"]
+CMD ["sh", "-c", "npx prisma db push && npm run dev"]
