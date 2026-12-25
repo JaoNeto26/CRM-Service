@@ -1,7 +1,7 @@
-import { Prisma } from '../generated/prisma_client';
-import prisma from './lib/prisma';
+import type { Prisma } from '../generated/prisma_client/client.js';
+import { prisma } from './config/database.js';
 
-export const createUser = async (user: Prisma.usuarioCreateInput) => {
+export const createUser = async (user: Prisma.UsuarioCreateInput) => {
     return await prisma.usuario.create({
         data: user,
     });

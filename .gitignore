@@ -2,7 +2,7 @@ node_modules
 
 build/
 
-config/
+/config/
 
 .env
 
@@ -15,3 +15,4 @@ crm-system/.docs/VITE_MIGRATION.md
 crm-system/.docs/UPGRADE_PLAN.md
 
 /generated/prisma
+/crm-system/backend/generated/prisma_client/
