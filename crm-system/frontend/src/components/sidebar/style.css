@@ -15,10 +15,10 @@
 
 .nav-browser {
     margin: auto 0;
-}
-
-.ti {
-    font-size: 35px;
+    
+    .ti {
+        font-size: 35px;
+    }
 }
 
 .nav-link {

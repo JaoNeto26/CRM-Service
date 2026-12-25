@@ -1,0 +1,20 @@
+.btn {
+    padding: 4px;
+    gap: 8px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    box-shadow: 4px 0px 4px rgba(0, 0, 0, 0.25);
+}
+
+.btn-light {
+    color: #394048;
+    background-color: #f6f4e8;
+}
+
+.btn-dark {
+    color: #f6f4e8;
+    background-color: #525965;
+}

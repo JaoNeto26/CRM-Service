@@ -14,10 +14,10 @@ function Sidebar() {
                 <i className="ti ti-calendar"></i>
                 Calendar
                 </NavLink>
-                {/* <NavLink to="/" className="nav-link">Teste</NavLink>
-                <NavLink to="/" className="nav-link">Teste</NavLink>
-                <NavLink to="/" className="nav-link">Teste</NavLink>
-                <NavLink to="/" className="nav-link">Teste</NavLink> */}
+                <NavLink to="/catalog" className="nav-link">
+                <i className="ti ti-scissors"></i>
+                Catalog
+                </NavLink>
             </nav>
         </aside>
     )

@@ -1,8 +1,9 @@
 import { BrowserRouter, Route, Routes } from "react-router";
-import Layout from "../pages/layout"
+import Layout from "../components/layout"
 import Calendar from "../pages/calendar";
 import Home from "../pages/home";
 import Login from "../pages/login";
+import Catalog from "../pages/catalog";
 
 function router() {
     return (
@@ -11,6 +12,7 @@ function router() {
                 <Route path="/" element={<Layout />}>
                     <Route path="/calendar" element={<Calendar />} />
                     <Route path="/home" element={<Home />} />
+                    <Route path="/catalog" element={<Catalog />} />
                 </Route>
 
                 <Route path="/login" element={<Login />} />
