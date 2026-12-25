@@ -11,3 +11,45 @@ body {
     color: #525965;
     align-items: normal;
 }
+
+label {
+    font-size: 16px;
+    font-weight: 500;
+    color: #525965;
+}
+
+input {
+    padding: 10px 6px;
+    border: 0.25px solid #525965;
+    border-radius: 10px;
+    font-size: 16px;
+    background-color: #f6f4e8;
+    outline: none;
+}
+
+input:focus {
+    background-color: #fff
+}
+
+select {
+    padding: 10px 6px;
+    border: 0.25px solid #525965;
+    border-radius: 10px;
+    font-size: 16px;
+    background-color: #f6f4e8;
+    outline: none;
+    box-sizing: content-box;
+}
+
+option {
+    font-size: 16px;
+}
+
+button {
+    padding: 6px;
+    font-size: 18px;
+    color: #f6f4e8;
+    border: 0.5px solid #394048;
+    background-color: #525965;
+    border-radius: 15px;
+}

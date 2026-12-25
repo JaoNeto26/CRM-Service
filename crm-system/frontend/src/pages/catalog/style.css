@@ -1,0 +1,39 @@
+.catalog {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.catalog-form {
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+.catalog-form div{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 5px;
+}
+
+.catalog-form label{
+    font-size: 18px;
+}
+
+.table-section th:first-child {
+    width: 100%;
+}
+
+.button-container {
+    display: flex;
+    gap: 8px;
+}
+.service-add_button{
+    padding: 12px 6px;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
